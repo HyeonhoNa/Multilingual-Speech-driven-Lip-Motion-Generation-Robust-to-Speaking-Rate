@@ -16,6 +16,8 @@ External code and snippets, model weights (including the project-specific step-9
 
 ## Run the complete local installation
 
+For evaluation, see [scoring commands](docs/SERVER_TESTING.md) and [LSE metric definitions](docs/LSE_METRICS.md).
+
 From the prepared local project directory:
 
 ```bash
