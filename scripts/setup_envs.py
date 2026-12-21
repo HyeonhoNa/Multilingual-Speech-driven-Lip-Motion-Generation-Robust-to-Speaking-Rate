@@ -44,10 +44,11 @@ def main():
                 raise RuntimeError(str(target) + ' exists without a matching location marker. Use --recreate to reinstall this packaged environment.')
             if target.is_symlink():
                 raise RuntimeError('Refusing to delete an environment symlink')
-            shutil.rmtree(target)
         print(name + ': checking archive, then unpacking', flush=True)
         if archive.stat().st_size != record['size'] or digest(archive) != record['sha256']:
             raise RuntimeError('Environment archive checksum mismatch: ' + name)
+        if target.exists():
+            shutil.rmtree(target)
         target.mkdir(parents=True)
         with tarfile.open(archive, 'r:gz') as tar:
             # All archives are locally produced and hash-pinned; reject path escapes.
