@@ -39,7 +39,7 @@ Use `--gpus 0,1` when two GPUs are available. Repeat the same command to resume.
 | `summary.json` | Completion count, averages and thresholds |
 | `logs/`, `evaluation/` | Progress and evaluator receipts |
 
-The local evaluation uses the frozen model without per-recording fitting. The evaluation tools use the Wav2Lip scoring scripts. See [server commands and live score output](docs/SERVER_TESTING.md) for saved scores, selected generation, full generation and video rescoring. The exact [LSE formulas, official reference code and papers](docs/LSE_METRICS.md) are documented separately. The original local runbook is retained at `local_docs/TTA_RUNBOOK.md`.
+The local evaluation uses the frozen model without per-recording fitting. The evaluation tools use the Wav2Lip scoring scripts. See [server commands and live score output](docs/SERVER_TESTING.md) for saved scores, selected generation, full generation and video rescoring. The exact [LSE formulas, official reference code and papers](docs/LSE_METRICS.md) are documented separately. The original runbook, `local_docs/TTA_RUNBOOK.md`, is available only in the local deployment and is excluded from the public repository.
 
 ## Acquire author source separately
 
