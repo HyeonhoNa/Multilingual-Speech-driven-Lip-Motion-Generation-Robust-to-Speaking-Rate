@@ -58,7 +58,10 @@ See [THIRD_PARTY.md](THIRD_PARTY.md) and [CITATIONS.bib](CITATIONS.bib) for comp
 
 ```bash
 python3 -m unittest discover -s tests -v
+git diff --cached --stat
 python3 scripts/check_release.py
 ```
+
+Run this check in a Git checkout. Review the staged diff above and stage any intended edits before rerunning the check. Unstaged edits and untracked files are excluded.
 
 The release check inspects staged Git objects to reject copied source trees, model/data files, local research modules and internal manifests. The full local deployment is verified separately with `python3 run.py verify`.
