@@ -372,7 +372,12 @@ def report(output, no_average=False, printer=None, worker_error=None):
     write_json(output / "results.json", dict(scores=rows))
     write_json(output / "summary.json", summary)
     write_csv(output / "cell.csv", rows, ["clip","identity","language","rate_bin","lse_d","lse_c","pass_both","video"])
-    for label, key in (("language","language"),("identity","identity"),("utterance","clip")):
+    for label, key in (
+        ("language", "language"),
+        ("identity", "identity"),
+        ("utterance", "clip"),
+        ("rate_bin", "rate_bin"),
+    ):
         groups = collections.defaultdict(list)
         for row in rows:
             groups[row[key]].append(row)
